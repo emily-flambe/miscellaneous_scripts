@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(rm -rf /)",
+      "Bash(*credentials*)",
+      "Bash(*secret*)",
+      "Bash(*password*)",
+      "Write(*.env*)",
+      "Write(*credentials*)",
+      "Write(*secret*)",
+      "Write(*.pem)",
+      "Write(*.key)"
+    ]
+  }
+}
